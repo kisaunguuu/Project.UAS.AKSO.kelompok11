@@ -1,0 +1,47 @@
+{
+  "kelompok": 11,
+  "anggota": [
+    "MUHAMMAD IHSAN GHIFFARI",
+    "26031554163",
+    "KAYSA BALQIS NAILA SALSABILA",
+    "26031554149",
+    "BAGUS FEBRYAN",
+    "26031554078"
+  ],
+  "konfig": {
+    "seed": 11002,
+    "n_file": 200,
+    "delay_ms": [
+      20,
+      300
+    ],
+    "ukuran_kb": [
+      10,
+      200
+    ],
+    "n_gambar": 300,
+    "sisi_gambar": 75,
+    "ambang": 5,
+    "worker": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "ulangan": 6,
+    "metode_start": "spawn",
+    "mode_uji_cepat": true
+  },
+  "konfig_id": "cd34417f",
+  "spek": {
+    "python": "3.14.4",
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_logis": 8,
+    "cpu_fisik": 4,
+    "ram_gb": 2.9,
+    "gil_aktif": true
+  }
+}
